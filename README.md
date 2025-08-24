@@ -1,2 +1,46 @@
-# StaxTech-java-Task-2
-A simple Java console-based To-Do List application that lets users add, view, update, delete, and mark tasks as completed. Built as part of StaxTech Internship Task 2, it uses Array List and Scanner to manage tasks efficiently, helping users organize daily activities in a beginner-friendly way.
+# ✅ To-Do List Application
+
+This is a **Java console-based To-Do List application** developed as part of **CodSoft Internship Task 3**.  
+The program allows users to create, view, update, and delete tasks. It helps in organizing daily activities in a simple and efficient way.
+
+---
+
+## 🚀 Features
+- ➕ Add new tasks  
+- 📋 View all tasks  
+- ✏️ Edit or update tasks  
+- ❌ Delete tasks  
+- 🎯 Mark tasks as completed  
+
+---
+
+## 📂 Project Structure
+ToDoList/
+└── ToDoList.java
+
+---
+
+## ▶️ How to Run
+```bash
+# Clone repository
+git clone https://github.com/<your-username>/ToDoList.git
+cd ToDoList
+
+# Compile
+javac ToDoList.java
+
+# Run
+java ToDoList
+🧪 Sample Output
+mathematica
+
+--- To-Do List Menu ---
+1. Add Task
+2. View Tasks
+3. Update Task
+4. Delete Task
+5. Mark Task as Completed
+6. Exit
+Enter your choice: 1
+Enter task: Complete internship project
+Task added successfully!
